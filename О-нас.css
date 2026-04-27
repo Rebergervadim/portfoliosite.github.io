@@ -1,0 +1,26 @@
+ .u-section-1 {
+  filter: none;
+  background-image: url("images/ChatGPTImage23.2026.11_30_06.jpg");
+}
+
+.u-section-1 .u-sheet-1 {
+  min-height: 451px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 400px;
+  }
+}.u-section-2 .u-sheet-1 {
+  min-height: 604px;
+}
+
+.u-section-2 .u-text-1 {
+  margin: 62px 50px -13px 0;
+}
+
+@media (max-width: 1199px) {
+  .u-section-2 .u-text-1 {
+    margin-right: 0;
+  }
+}
